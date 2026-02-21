@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '0 * * * *' # every hour
 
+permissions:
+  actions: write
+  contents: read
+
 jobs:
   delete-artifacts:
     runs-on: ubuntu-24.04
